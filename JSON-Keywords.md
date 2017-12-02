@@ -1,3 +1,4 @@
 JSON Keywords
 
-Pretty Print
+* Pretty Print
+* JSON Path
