@@ -8,6 +8,7 @@
 * Easy for machines to parse and generate
 * JSON format that is completely language independent
 * An Ideal data-interchange language
+* A common use of JSON is to exchange data to/from a web server.
 
 
 
