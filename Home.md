@@ -1,0 +1,19 @@
+# All-About-JSON
+
+***
+![JSON](https://www.json.org/object.gif)
+* **JSON:** JavaScript Object Notation
+* A lightweight data-interchange format
+* Easy for humans to read and write
+* Easy for machines to parse and generate
+* JSON format that is completely language independent
+* An Ideal data-interchange language
+
+
+
+
+
+***
+
+### References:
+1. https://www.json.org/
