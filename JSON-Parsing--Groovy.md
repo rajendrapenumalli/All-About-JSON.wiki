@@ -13,7 +13,7 @@ import groovy.json.JsonSlurper;
 
 def jsonSlurper = new JsonSlurper();
 def object = jsonSlurper.parseText('{ "name": "Rajendra Prasad" }');
-
+assert !(object .isEmpty())
 assert object instanceof Map;
 assert object.name == 'John Doe';
 ```
