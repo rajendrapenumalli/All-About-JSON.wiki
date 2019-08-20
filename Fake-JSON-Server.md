@@ -1,0 +1,40 @@
+### Steps to install JSON Server Locally 
+1. Install npm
+   ```
+   sudo apt install npm
+   ```
+2. Install json-server
+  ```
+   sudo npm install -g json-server
+  ```
+3. Create DB file with following content
+ ```
+/home/raj# touch db.json
+/home/raj# vi db.json 
+```
+
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Pankaj",
+      "salary": "10000"
+    },
+    {
+      "name": "David",
+      "salary": "5000",
+      "id": 2
+    }
+  ]
+}
+
+4. start JSON server with above DB file
+
+```
+json-server --watch db.json
+
+```
+
+
+#### References:
+https://www.journaldev.com/10660/json-server
