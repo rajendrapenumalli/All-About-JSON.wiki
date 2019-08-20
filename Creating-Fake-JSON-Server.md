@@ -40,4 +40,6 @@ json-server db.json --host [Local LAN IP]
 ```
 
 #### References:
-https://www.journaldev.com/10660/json-server
+* https://www.journaldev.com/10660/json-server
+* https://github.com/typicode/demo/blob/master/db.json
+
