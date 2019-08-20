@@ -34,7 +34,10 @@
 json-server --watch db.json
 
 ```
-
+5. By default this json server cannot be accessed by another machine within the LAN netwok,to enable that start json server with following command:
+```
+json-server [insert your JSON file] --host [insert your LAN IP]
+```
 
 #### References:
 https://www.journaldev.com/10660/json-server
