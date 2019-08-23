@@ -1,5 +1,16 @@
 # All-About-JSON
 ![JSON](https://github.com/rajendrapenumalli/All-About-JSON/blob/master/untitled-diagram.png)
+
+#### 1. Object
+```
+{ "myString" : "Rajendra",   "myNum" : 17, "myBool" : false }
+
+
+```
+#### 2. Array
+```
+[ "Rajendra", 17, false ]
+```
 ***
 ![JSON](https://www.json.org/object.gif)
 * **JSON:** JavaScript Object Notation
